@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="JulAI — личный помощник на базе ИИ, работающий с Google Таблицами и Документами, которые вы сами выбрали.">
+<title>О JulAI</title>
+<style>
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}nav a{margin-right:1rem}
+.note{background:#f4f4f6;border-radius:8px;padding:.7rem 1rem}code{background:#f4f4f6;padding:0 .25rem;border-radius:4px}
+footer{margin-top:3rem;color:#6e6e73;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><a href="index.html">О JulAI</a><a href="privacy.html">Политика конфиденциальности</a></nav>
+<h1>О JulAI</h1>
+<p><strong>JulAI</strong> — личный рабочий помощник на основе искусственного интеллекта. Вы ставите задачу в чате на сайте, а помощник выполняет её: читает и готовит тексты, таблицы и документы.</p>
+
+<h2>Что делает подключение Google</h2>
+<p>Если вы нажмёте в настройках сайта кнопку «Подключить Google», JulAI сможет работать с <strong>теми файлами Google Диска, которые вы сами выбрали</strong> в окне выбора Google (Google Picker), и с файлами, которые JulAI создал по вашей просьбе. Это доступ <code>drive.file</code>: остального Диска приложение не видит, и это ограничение обеспечивает сам Google. Кроме того, запрашиваются <code>openid</code> и <code>email</code> — чтобы показать, какой аккаунт подключён.</p>
+<ul>
+<li>Помощник читает выбранные вами Таблицы и Документы только по вашей задаче.</li>
+<li>Запись в файл по умолчанию выключена. Когда помощник предлагает изменение, вы видите его на карточке и подтверждаете сами; перед записью сохраняется копия для отката.</li>
+<li>У каждого пользователя свой Google: помощник работает только с Google того, кто поставил задачу, и не видит чужой.</li>
+<li>Gmail, Календарь, контакты и остальной Диск <strong>не подключаются</strong>.</li>
+</ul>
+
+<h2>Как отключить</h2>
+<p>В настройках сайта нажмите «Отключить Google»: доступ отзывается у Google, сохранённый ключ доступа удаляется. Отозвать доступ можно и самому на странице Google <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Кому принадлежит</h2>
+<p>JulAI — личный проект, не коммерческий сервис и не публичное приложение для всех. Подключить Google могут только пользователи, которых владелица добавила сама.</p>
+<p class="note">Вопросы и запросы на удаление данных: <strong><a href="mailto:jhuljhull22@gmail.com">jhuljhull22@gmail.com</a></strong>. Подробности о данных — на странице <a href="privacy.html">«Политика конфиденциальности»</a>.</p>
+
+<h2>In English</h2>
+<p>JulAI is a personal AI assistant. After a user explicitly connects their Google account, it can work only with the Google Drive files that the user selects in Google Picker (or that JulAI creates for them) — the <code>drive.file</code> scope — plus <code>openid email</code> to show which account is connected. Gmail, Calendar and the rest of Drive are not accessed. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<footer>JulAI — личный проект. Страница статическая: без скриптов, без внешних ресурсов и без счётчиков.</footer>
+</body>
+</html>
