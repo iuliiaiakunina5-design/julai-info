@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Какие данные получает JulAI от Google, где они хранятся, кому передаются и как их удалить.">
+<title>Политика конфиденциальности — JulAI</title>
+<style>
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}
+h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}nav a{margin-right:1rem}
+.note{background:#f4f4f6;border-radius:8px;padding:.7rem 1rem}code{background:#f4f4f6;padding:0 .25rem;border-radius:4px}
+footer{margin-top:3rem;color:#6e6e73;font-size:.9rem}
+</style>
+</head>
+<body>
+<nav><a href="index.html">О JulAI</a><a href="privacy.html">Политика конфиденциальности</a></nav>
+<h1>Политика конфиденциальности JulAI</h1>
+<p>Действует с: <strong>28.12.2026</strong>. Относится к подключению Google в JulAI (<a href="index.html">что это</a>).</p>
+
+<h2>1. Какие данные мы получаем</h2>
+<ul>
+<li><strong>Сведения об аккаунте Google</strong> (области <code>openid</code>, <code>email</code>): адрес электронной почты и постоянный идентификатор аккаунта. Нужны, чтобы показать, какой аккаунт подключён, и не перепутать аккаунты.</li>
+<li><strong>Файлы Google Диска, которые вы выбрали</strong> в окне Google Picker или которые JulAI создал для вас (область <code>drive.file</code>): идентификатор, название, тип и — когда вы поручили задачу с этим файлом — содержимое файла (ячейки таблицы, текст документа). Другие файлы Диска недоступны.</li>
+<li><strong>Ключ доступа (refresh token)</strong>, который выдал Google после вашего согласия.</li>
+<li>Служебные записи: журнал действий помощника (какая операция, для какого пользователя, чем закончилась — без содержимого ключей) и копии фрагментов файлов, сохранённые перед записью для отката.</li>
+</ul>
+
+<h2>2. Для чего используем</h2>
+<p>Только чтобы выполнять ваши задачи в JulAI: прочитать выбранный файл, подготовить изменение, после вашего подтверждения записать его, при необходимости откатить. Мы не используем данные Google для рекламы, не продаём их, не создаём по ним профили и не показываем людям, кроме вас (и владелицы сервиса при разборе ошибки по вашему запросу).</p>
+
+<h2>3. Кому передаются данные</h2>
+<ul>
+<li>Содержимое выбранных вами файлов передаётся <strong>поставщикам моделей ИИ</strong>, которые обрабатывают вашу задачу в JulAI (сейчас — <strong>Anthropic</strong> (Claude) и <strong>OpenAI</strong> (Codex)), и только в объёме задачи, которую вы поставили. Поставщики моделей действуют по своим условиям обработки данных.</li>
+<li>Иным третьим лицам данные из Google не передаются, кроме случаев, когда этого требует закон.</li>
+</ul>
+<p>Данные, полученные от Google, <strong>не используются для обучения общих моделей ИИ или машинного обучения</strong> — ни нами, ни как условие передачи поставщикам моделей: они обрабатывают их только для выполнения вашей задачи.</p>
+<p class="note">Использование и передача JulAI информации, полученной от Google API, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy">Политике в отношении пользовательских данных сервисов Google API</a>, включая требования об ограниченном использовании (Limited Use).<br>
+JulAI's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<h2>4. Где и как хранится</h2>
+<ul>
+<li>Данные хранятся на сервере владелицы сервиса. Ключ доступа каждого пользователя лежит в отдельном файле, зашифрованном (AES-256-GCM); ключ шифрования недоступен ни помощникам, ни сайту.</li>
+<li>Помощники работают в изолированной среде и не имеют прав читать ключи доступа: они могут только вызывать операции службы-посредника, которая сама проверяет, чей это файл.</li>
+<li>Данные одного пользователя не доступны задачам другого.</li>
+</ul>
+
+<h2>5. Сколько хранится, как удалить</h2>
+<ul>
+<li>Кнопка «Отключить Google» в настройках сайта: ключ доступа отзывается у Google и удаляется с сервера, список выбранных файлов очищается.</li>
+<li>Копии фрагментов файлов для отката и журнал действий после отключения остаются на сервере, чтобы вы могли откатить свои записи после повторного подключения. Их удаляют полностью по вашему запросу (см. раздел 7).</li>
+<li>Вы также можете сами отозвать доступ на странице <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>6. Дети</h2>
+<p>Сервис не предназначен для лиц младше 18 лет.</p>
+
+<h2>7. Контакты</h2>
+<p>Вопросы, запросы на доступ и на удаление данных: <strong><a href="mailto:jhuljhull22@gmail.com">jhuljhull22@gmail.com</a></strong>. Мы ответим в разумный срок.</p>
+
+<h2>8. Изменения</h2>
+<p>При изменении политики мы обновим эту страницу и дату вверху.</p>
+
+<h2>In English (summary)</h2>
+<p>JulAI is a personal AI assistant. With your consent it receives your Google account email and ID (<code>openid email</code>) and access to the Drive files you select in Google Picker or that JulAI creates (<code>drive.file</code>). The data is used only to perform tasks you give JulAI; it is not used for advertising, not sold, and not used to build profiles. File content you assign to a task is processed by the AI model providers that run your task (currently Anthropic and OpenAI). Google user data is not used to develop, improve or train generalized AI/ML models. Refresh tokens are stored encrypted on the server and are unreadable to the AI agents. “Disconnect Google” revokes the token at Google and deletes it; rollback copies and the action log stay until you ask for deletion at the contact above. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<footer>JulAI — личный проект. Страница статическая: без скриптов, без внешних ресурсов и без счётчиков.</footer>
+</body>
+</html>
